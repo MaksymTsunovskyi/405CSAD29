@@ -19,6 +19,6 @@ Treat each prompt's success conditions as a gate. Start the next prompt only aft
 
 Before creating or changing files, inspect the repository. Preserve existing work and configuration; do not overwrite a file when a focused edit or no change is sufficient. Do not commit or push.
 
-The final implementation target is the Java 21 Maven/JUnit 5 console application, addition and `BasicAddition` test, executable `hello.jar`, ignored `target/`, `mvn verify` CI scripts, and GitHub Actions matrix for Windows/Linux/macOS with JAR artifact upload. These are instructions for a later project-generation run, not outputs to create while preparing this documentation.
+Running `/lab1-init` immediately executes these five steps and generates the Java 21 Maven/JUnit 5 console application in `feature/lab1-hello-world`: the addition and `BasicAddition` test, executable `hello.jar`, ignored `target/`, `mvn verify` CI scripts, and GitHub Actions matrix for Windows/Linux/macOS with JAR artifact upload.
 
 Finish by summarizing completed prompts, checks and outcomes, files changed, and any remaining blockers.
